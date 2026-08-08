@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservation | Imagination Restaurant</title>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <h1 class="logo">
+                Imagination Restaurant
+            </h1>
+            <nav>
+                <ul class="nav-list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html" class="active">Reservation</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-title">
+        <h2>Reservation & Contact</h2>
+        <p>
+            ご予約・お問い合わせはこちらからお気軽にどうぞ。
+        </p>
+    </section>
+
+    <section class="container">
+        <form id="reservationForm" class="contact-form">
+            <div class="form-group">
+                <label for="name">お名前</label>
+                <input  type="text"  id="name"  required  placeholder="山田 太郎">
+            </div>
+            <div class="form-group">
+                <label for="email">メールアドレス</label>
+                <input  type="email"  id="email"  required  placeholder="sample@example.com">
+            </div>
+            <div class="form-group">
+                <label for="date">ご予約日</label>
+                <input  type="date"  id="date"  required>
+            </div>
+            <div class="form-group">
+                <label for="people">人数</label>
+                <select id="people">
+                    <option value="1">1名</option>
+                    <option value="2">2名</option>
+                    <option value="3">3名</option>
+                    <option value="4">4名</option>
+                    <option value="5">5名</option>
+                    <option value="6">6名以上</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="course">
+                    ご希望コース
+                </label>
+                <select id="course">
+                    <option>シェフおすすめコース</option>
+                    <option>プレミアムコース</option>
+                    <option>アニバーサリーコース</option>
+                    <option>席のみ予約</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="message">
+                    ご要望・お問い合わせ
+                </label>
+                <textarea  id="message"  rows="6" placeholder="ご要望がございましたらご入力ください。"></textarea>
+            </div>
+            <div class="form-buttons">
+                <button  type="submit"  class="btn">
+                    予約を送信
+                </button>
+                <button type="reset"  id="resetForm" class="btn">
+                    リセット
+                </button>
+            </div>
+        </form>
+    </section>
+
+    <section class="container">
+        <div id="resultMessage" class="result-message">
+        </div>
+    </section>
+
+    <section class="container">
+        <h2 class="section-title">
+            Restaurant Information
+        </h2>
+        <div class="info-grid">
+            <div class="info-card">
+                <h3>営業時間</h3>
+                <p>11:00 ～ 22:00</p>
+            </div>
+            <div class="info-card">
+                <h3>定休日</h3>
+                <p>毎週火曜日</p>
+            </div>
+            <div class="info-card">
+                <h3>住所</h3>
+                <p>東京都○○区 Imagination Street 1-2-3</p>
+            </div>
+            <div class="info-card">
+                <h3>電話番号</h3>
+                <p>03-1234-5678</p>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <p>
+            © 2026 Imagination Restaurant
+        </p>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>

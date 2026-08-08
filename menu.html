@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu | Imagination Restaurant</title>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <div class="container header-container">
+            <h1 class="logo">
+                Imagination Restaurant
+            </h1>
+            <nav>
+                <ul class="nav-list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html" class="active">Menu</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html">Reservation</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-title">
+        <h2>Our Menu</h2>
+        <p>
+            人気メニューをご紹介します。
+        </p>
+    </section>
+
+    <section class="container">
+        <div class="search-area">
+            <input  type="text"  id="searchBox"  placeholder="料理名を入力してください">
+            <button id="searchBtn" class="btn">
+                検索
+            </button>
+            <button id="resetBtn" class="btn">
+                すべて表示
+            </button>
+        </div>
+    </section>
+
+    <section class="container">
+        <div id="menuContainer" class="menu-grid">
+          /*画像は自動生成*/
+        </div>
+    </section>
+
+    <section class="container">
+        <p id="menuCount">
+            メニュー数：0件
+        </p>
+    </section>
+
+    <section class="container">
+        <h2 class="section-title">
+            Chef's Recommendation
+        </h2>
+        <button  id="randomMenuBtn" class="btn">
+            ランダムでおすすめ
+        </button>
+        <div id="randomMenu">
+        </div>
+    </section>
+
+    <footer>
+        <p>
+            © 2026 Imagination Restaurant
+        </p>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Imagination Restaurant</title>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <h1 class="logo">
+                Imagination Restaurant
+            </h1>
+            <nav>
+                <ul class="nav-list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="gallery.html" class="active">Gallery</a></li>
+                    <li><a href="contact.html">Reservation</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-title">
+        <h2>Gallery</h2>
+        <p>
+            お料理や店内の写真をご覧ください。
+        </p>
+    </section>
+
+    <section class="container">
+        <div class="gallery-filter">
+            <button class="btn filter-btn" data-category="all">
+                すべて
+            </button>
+            <button class="btn filter-btn" data-category="food">
+                料理
+            </button>
+            <button class="btn filter-btn" data-category="interior">
+                店内
+            </button>
+            <button class="btn filter-btn" data-category="dessert">
+                デザート
+            </button>
+        </div>
+    </section>
+
+    <section class="container">
+        <div id="galleryContainer" class="gallery-grid">
+        <!-- 画像は自動生成  -->
+        </div>
+    </section>
+
+    <div id="imageModal" class="modal">
+        <span id="closeModal" class="close">&times;</span>
+        <img  id="modalImage"  class="modal-content"  src=""  alt="Gallery Image">
+        <p id="modalCaption"></p>
+    </div>
+
+    <section class="container">
+        <h2 class="section-title">
+            Today's Featured Photo
+        </h2>
+        <div class="slideshow">
+            <img  id="slideImage"  src=""  alt="Slideshow">
+            <div class="slide-buttons">
+                <button id="prevBtn" class="btn">
+                    ◀ Prev
+                </button>
+                <button id="nextBtn" class="btn">
+                    Next ▶
+                </button>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <p>
+            © 2026 Imagination Restaurant
+        </p>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
